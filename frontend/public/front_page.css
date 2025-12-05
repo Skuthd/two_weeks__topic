@@ -1,0 +1,19 @@
+/* * {
+    background-color : #6f7373;
+    font-family: white;
+} */
+
+.debug-border {
+    border: 1px solid red;  /* 紅色邊框，看得清楚 */
+    padding: 2px;            /* 給一點內距，方便觀察 */
+}
+
+
+.fill-remaining {
+  min-height: calc(100vh - 300px);
+}
+
+.selected-date {
+  border: 2px solid blue;
+  border-radius: 50%;
+}
